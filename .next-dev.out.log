@@ -1,0 +1,53 @@
+
+> siddhant-jadhav-portfolio@1.0.0 dev
+> next dev -p 3001
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 2.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s (559 modules)
+ GET / 200 in 5052ms
+ GET / 200 in 171ms
+ ○ Compiling /icon.svg ...
+ ✓ Compiled /icon.svg in 937ms (329 modules)
+ GET /icon.svg?5abe22bb04bed681 200 in 1123ms
+ GET / 200 in 207ms
+ GET /icon.svg?5abe22bb04bed681 200 in 13ms
+ ○ Compiling /projects/[slug] ...
+ ✓ Compiled /projects/[slug] in 5.1s (569 modules)
+ GET / 200 in 2602ms
+ ✓ Compiled in 10.8s (569 modules)
+ ✓ Compiled in 919ms (569 modules)
+ ✓ Compiled in 3s (569 modules)
+ ✓ Compiled in 712ms (569 modules)
+ ✓ Compiled in 950ms (569 modules)
+ ✓ Compiled in 3.1s (569 modules)
+ ✓ Compiled in 662ms (569 modules)
+ ✓ Compiled in 1285ms (569 modules)
+ ✓ Compiled in 1226ms (569 modules)
+ ✓ Compiled in 2.7s (569 modules)
+ ✓ Compiled in 1186ms (569 modules)
+ ✓ Compiled in 1912ms (569 modules)
+ ✓ Compiled in 1819ms (569 modules)
+ ✓ Compiled in 2.9s (569 modules)
+ ✓ Compiled in 1044ms (569 modules)
+ ✓ Compiled in 2.1s (569 modules)
+ ✓ Compiled in 2.1s (569 modules)
+ ✓ Compiled in 2.2s (569 modules)
+ ✓ Compiled in 2.2s (569 modules)
+ ✓ Compiled in 1490ms (569 modules)
+ ✓ Compiled in 1401ms (569 modules)
+ ✓ Compiled in 1434ms (569 modules)
+ ✓ Compiled in 1638ms (569 modules)
+ ✓ Compiled in 442ms (260 modules)
+ ✓ Compiled in 758ms (569 modules)
+ ✓ Compiled in 1417ms (569 modules)
+ ✓ Compiled in 798ms (569 modules)
+ ✓ Compiled in 1665ms (569 modules)
+ GET /projects/ai-first-healthcare-crm 200 in 740ms
+ ○ Compiling /icon.svg ...
+ ✓ Compiled /icon.svg in 702ms (339 modules)
+ GET /icon.svg?5abe22bb04bed681 200 in 962ms
