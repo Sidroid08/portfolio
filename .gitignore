@@ -30,3 +30,13 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# local dev logs
+*.out.log
+*.err.log
+
+# repo audit clones (local reference only)
+.repo-audit/
+
+# claude code
+.claude/
